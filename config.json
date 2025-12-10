@@ -1,0 +1,13 @@
+{
+  "player_id": "irmak",
+  "webhook_post_url": "https://n8n.example.com/webhook/stats",
+  "webhook_get_url": "https://n8n.example.com/webhook/leaderboard",
+  "volume": 0.45,
+  "music_volume": 0.14,
+  "music_enabled": true,
+  "window_width": 1440,
+  "window_height": 900,
+  "fps": 60,
+  "fullscreen": true,
+  "player_name": "irmak"
+}
