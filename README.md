@@ -245,23 +245,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - **n8n Team** - For the innovative automation platform
 - **Python Community** - For the robust ecosystem and libraries
 
-## 📞 Support
-
-- 🐛 **Bug Reports**: [GitHub Issues](https://github.com/yourusername/virtual-pet-game/issues)
-- 💡 **Feature Requests**: [GitHub Discussions](https://github.com/yourusername/virtual-pet-game/discussions)
-- 📧 **Contact**: your.email@example.com
-
-## 🔮 Roadmap
-
-- [ ] Mobile version using Kivy
-- [ ] Multiplayer pet visits
-- [ ] Pet customization (skins, accessories)
-- [ ] Achievement system
-- [ ] Cloud save functionality
-- [ ] Advanced AI behavior patterns
 
 ---
 
 **Made with ❤️ and Python**
 
 *Experience the joy of virtual pet ownership with competitive multiplayer features!*
+
